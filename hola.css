@@ -1,0 +1,39 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(./e.jpg);
+}
+
+h1 {
+    position: relative;
+    margin: 0;
+    left: 40%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.bloque {
+    display: flex;
+    justify-content: space-around;
+}
+
+.Tarjeta1 {
+    background-color: skyblue;
+    height: 245px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.Tarjeta2 {
+    background-color: red;
+    width: 300PX;
+    height: 240px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.info {
+    background-color: blue;
+    width: 100%;
+}
